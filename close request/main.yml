@@ -7,7 +7,6 @@
     portal: ""          # Portal path, e.g., helpdesk
     api_key: ""         # Your API Key / OAuth token
     request_id: ""      # Request ID to reassign
-    new_status: "Closed" # Open , On Hold , Closed , Reolved , Canceled
 
   tasks:
     - name: Update request status
@@ -24,7 +23,7 @@
             {
               "request": {
                 "status": {
-                  "name": "{{ new_status }}"
+                  "name": "Closed"
                 }
               }
             }
